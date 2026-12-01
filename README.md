@@ -1,73 +1,43 @@
-# Bernardo Dutra Lemos
-  
-**Ciência da Computação @ UFMG · Pesquisa em IA & NLP · Engenharia de    
-Software**
-                                                                         
-Belo Horizonte, Brasil · [LinkedIn](https://linkedin.com/in/SEU-USUARIO](https://www.linkedin.com/in/bernardo-dutra-lemos-72309b1a3/)) · [Email](mailto:bdutralemos@gmail.com)   
-                                                                         
----
+ # Bernardo Dutra Lemos                                                                                                                                                                 
+                                                                                                                                                                                           
+  **Computer Science @ UFMG · AI & NLP Research · Software Engineering**                                                                                                                 
+                                                                                                                                                                                         
+  Belo Horizonte, Brazil · [LinkedIn](https://www.linkedin.com/in/bernardo-dutra-lemos-72309b1a3/) · [Google Scholar / Lattes](https://YOUR-LINK) · [Email](mailto:bdutralemos@gmail.com)                               
+                                                                                                                                                                                         
+  ---                                                                                                                                                                                    
+                                                                                                                                                                                         
+  ### About                                                                                                                                                                              
+                                                                                                                                                                                         
+  Computer Science senior at **Universidade Federal de Minas Gerais (UFMG)**, with an academic exchange at **Universidade do Minho (Portugal)** and a technical degree in Industrial     
+  Automation from **COLTEC/UFMG**.                                                                                                                                                       
+                                                                                                                                                                                         
+  Over the past ~4 years, I have been conducting research at the Department of Computer Science (DCC/UFMG) on machine learning efficiency — focusing on **unsupervised instance          
+  selection**, latent-space representations, and Pareto trade-offs between computational cost and predictive effectiveness.
 
-### Sobre
+  ---
 
-Concluinte de Ciência da Computação na **Universidade Federal de Minas   
-Gerais (UFMG)**, com intercâmbio acadêmico na **Universidade do Minho    
-(Portugal)** e formação técnica em Automação Industrial pelo
-**COLTEC/UFMG**.
+  ### Research & Experience
 
-Atuo há cerca de 4 anos com pesquisa no Departamento de Ciência da       
-Computação (DCC/UFMG) investigando eficiência em aprendizado de máquina —
-especialmente **seleção não supervisionada de instâncias**,
-representações em espaços latentes e *trade-offs* entre custo            
-computacional e eficácia preditiva.
+  - **Unsupervised Instance Selection for NLP (DCC/UFMG)**
+    Developing [`Unsupervised_IS`](https://github.com/bdlemos/Unsupervised_IS), a framework leveraging latent-space geometry and entropy-based adaptive pruning to reduce Transformer    
+    (*RoBERTa*, *ModernBERT*) fine-tuning costs while preserving downstream effectiveness.                                                                                               
+  - **Pipeline Failure Prevention (UFMG · Petrobras · GALP)**                                                                                                                            
+    Applied research on Transfer Learning and domain adaptation for ultrasonic corrosion detection, combining Continuous Wavelet Transforms (CWT), Denoising Autoencoders, and XGBoost.  
+  - **R&D Intern in AI & Data Science — ISQ Brasil**
+    Built AI and data science models for digital transformation, automated internal workflows, developed web productivity tools, and structured relational and vector knowledge bases    
+    (RAG).
+  - **Publications & Awards**
+    First author of the **Best Short Paper at SBBD 2025** (Brazilian Symposium on Databases), with two peer-reviewed national publications during undergrad.
 
----
+  ---
 
-### Pesquisa & Experiência
+  ### Tech Stack
 
-- **Seleção Não Supervisionada de Instâncias em NLP (DCC/UFMG)** 
-  Desenvolvimento do                                                     
-  [`Unsupervised_IS`](https://github.com/bdlemos/Unsupervised_IS),       
-  framework baseado em propriedades geométricas de espaços latentes e    
-  autocalibração por entropia para reduzir o custo de *fine-tuning* de   
-  Transformers (*RoBERTa*, *ModernBERT*) preservando desempenho.         
-- **Prevenção de Falhas em Dutos (UFMG · Petrobras · GALP)**
-  Pesquisa aplicada em *Transfer Learning* e adaptação de domínio para   
-  detecção de corrosão a partir de sinais ultrassônicos, utilizando      
-  Transformada Wavelet Contínua (CWT), *Denoising Autoencoders* e        
-  XGBoost.
-- **P&D em IA e Ciência de Dados — ISQ Brasil**
-  Desenvolvimento de modelos de IA para transformação digital, automação 
-  de processos internos, plataformas web de produtividade e estruturação 
-  de bases de conhecimento relacionais e vetoriais (RAG).
-- **Produção Científica**
-  Autor principal do artigo premiado como **Best Short Paper no SBBD     
-  2025** (Simpósio Brasileiro de Bancos de Dados), com duas publicações  
-  nacionais durante a graduação.
+  | Area | Technologies |
+  | :--- | :--- |
+  | **Languages** | Python, C++, TypeScript, Shell |
+  | **AI & Data Science** | PyTorch, Hugging Face Transformers, Scikit-Learn, XGBoost, NumPy, SciPy, Pandas |
+  | **Engineering & Systems** | CMake, `pybind11`, Linux, Git, Docker, Relational & Vector Databases |
+  | **Web** | Next.js, Tailwind CSS, REST APIs |
 
---- 
-
-### Stack
-
-| Área | Tecnologias |
-| :--- | :--- |
-| **Linguagens** | Python, C++, TypeScript, Shell |
-| **IA & Ciência de Dados** | PyTorch, Hugging Face Transformers,   
-Scikit-Learn, XGBoost, NumPy, SciPy, Pandas |
-| **Engenharia & Sistemas** | CMake, `pybind11`, Linux, Git, Docker,     
-bancos relacionais e vetoriais | 
-| **Web** | Next.js, Tailwind CSS, APIs REST | 
-
----
-
-<div align="center">
-  <a href="https://github.com/bdlemos">                                  
-    <img height="170em"
-    src="https://github-readme-stats.vercel.app/api?username=bdlemos&show
-    _icons=true&include_all_commits=true&count_private=true&theme=transpa
-    rent&hide_border=true" />                                            
-    <img height="170em"                                                  
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=b
-    dlemos&layout=compact&langs_count=7&theme=transparent&hide_border=tru
-    e" />                                                                
-  </a>
-    </div>
+  ---
